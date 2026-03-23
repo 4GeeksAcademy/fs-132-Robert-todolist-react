@@ -9,3 +9,12 @@
     import 'relative/path/to/stylesheet.scss';
 
 */
+body {
+    background: rgb(173, 173, 173);
+};
+.fancy {
+    width: 2rem;
+    height: 2rem;
+    padding: 0;
+    font-size: 1rem;
+};
