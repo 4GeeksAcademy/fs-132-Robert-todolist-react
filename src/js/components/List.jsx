@@ -23,7 +23,7 @@ const List = ({ data, updateList }) => {
                             <span>{el}</span>
                             {/* Botón de eliminar (X) */}
                             <button
-                                className="btn btn-sm btn-outline-danger rounded-circle fancy"
+                                className="btn btn-sm btn-outline-danger rounded-circle"
                                 onClick={() => deleteTask(i)}
                                 title="Delete"
                             >

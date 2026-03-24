@@ -11,10 +11,12 @@
 */
 body {
     background: rgb(173, 173, 173);
-};
-.fancy {
-    width: 2rem;
-    height: 2rem;
-    padding: 0;
-    font-size: 1rem;
-};
+}
+
+li:hover button {
+    display: block!important;
+}
+
+li button {
+    display: none!important;
+}

@@ -20,7 +20,7 @@ const Home = () => {
 		<div className="container my-5">
 			<div className="row justify-content-center">
 				<div className="col-lg-8 col-md-10">
-					<h1 className="text-center mb-4 fw-bold text-secundary">Task List</h1>
+					<h1 className="text-center mb-4 display-1">Task List</h1>
 
 					<Taskform list={taskList} updateList={setTaskList} />
 
